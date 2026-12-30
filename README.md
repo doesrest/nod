@@ -80,7 +80,7 @@ Keep `APP_SECRET` safe. If it changes, everyone has to sign in again.
 Create a key under Settings, then:
 
 ```ts
-import { Nod } from "nod-client";
+import { Nod } from "@doesrest/nod";
 
 const nod = new Nod({ key: process.env.NOD_KEY!, url: "http://localhost:3000" });
 const request = await nod.requests.decide({ agent: "Support", action: "refund.create", detail: "Order 1042 arrived broken", amount: 18000 });

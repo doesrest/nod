@@ -30,7 +30,7 @@ test("the TypeScript SDK asks, waits and explains mistakes", async () => {
 
 test("the Python SDK does the same", async () => {
   const stdout = await python(`
-from nod_client import Nod, NodError
+from doesrest_nod import Nod, NodError
 nod = Nod("${app.key}", url="${app.url}")
 rule = nod.rules.add("ship.*", decision="refuse")
 print(nod.requests.decide("Shop", action="ship.box")["status"])

@@ -4,7 +4,7 @@ Ask for permission before your agent does something that matters. It needs Pytho
 
 ```python
 import os
-from nod_client import Nod
+from doesrest_nod import Nod
 
 nod = Nod(os.environ["NOD_KEY"], url="http://localhost:3000")
 request = nod.requests.decide("Support", action="refund.create", detail="Order 1042 arrived broken", amount=18000)

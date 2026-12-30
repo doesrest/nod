@@ -1,5 +1,5 @@
 {
-  "name": "nod-client",
+  "name": "@doesrest/nod",
   "version": "0.1.0",
   "description": "Permissions, budgets and approvals for AI agents",
   "license": "MIT",
