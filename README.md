@@ -22,7 +22,7 @@ Nod decides what AI agents may do. An agent asks before it pays, sends, deletes 
 ## Run it with Docker
 
 ```sh
-git clone https://github.com/mossmont/nod.git
+git clone https://github.com/doesrest/nod.git
 cd nod
 docker compose up -d
 docker compose logs
@@ -34,7 +34,7 @@ Everything lives in one volume. To put it on a domain, set `APP_URL` to the addr
 
 ## Run it without Docker
 
-You need Node 22.13 or newer.
+You need Node 22.19 or newer.
 
 ```sh
 npm ci

@@ -4,6 +4,12 @@
   "description": "Permissions, budgets and approvals for AI agents",
   "license": "MIT",
   "author": "Mossmont Developers <developers@mossmont.com>",
+  "homepage": "https://nod.does.rest",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/doesrest/nod.git",
+    "directory": "sdk/typescript"
+  },
   "type": "module",
   "exports": {
     ".": {
